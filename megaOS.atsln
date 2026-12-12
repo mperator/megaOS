@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Atmel Studio Solution File, Format Version 11.00
+Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "megaOS", "megaOS\megaOS.cproj", "{2C9952A3-DA93-4DCF-9EF0-5E76BCFDD580}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|AVR = Debug|AVR
+		Release|AVR = Release|AVR
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2C9952A3-DA93-4DCF-9EF0-5E76BCFDD580}.Debug|AVR.ActiveCfg = Debug|AVR
+		{2C9952A3-DA93-4DCF-9EF0-5E76BCFDD580}.Debug|AVR.Build.0 = Debug|AVR
+		{2C9952A3-DA93-4DCF-9EF0-5E76BCFDD580}.Release|AVR.ActiveCfg = Release|AVR
+		{2C9952A3-DA93-4DCF-9EF0-5E76BCFDD580}.Release|AVR.Build.0 = Release|AVR
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

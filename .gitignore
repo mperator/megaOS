@@ -1,0 +1,17 @@
+# Build output
+Debug/
+Release/
+build/
+*.o
+*.d
+*.elf
+*.hex
+*.eep
+*.lss
+*.map
+*.srec
+
+# Atmel Studio / Microchip Studio user files
+*.atsuo
+*.componentinfo.xml
+.vs/
