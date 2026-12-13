@@ -329,6 +329,12 @@
     <Compile Include="src\megaOS\syscalls.c">
       <SubType>compile</SubType>
     </Compile>
+    <Compile Include="src\userspace\demo_fireworks.c">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="src\userspace\demo_scheduler.c">
+      <SubType>compile</SubType>
+    </Compile>
     <Compile Include="src\userspace\userspace.c">
       <SubType>compile</SubType>
     </Compile>
@@ -390,6 +396,9 @@
       <SubType>compile</SubType>
     </Compile>
     <Compile Include="src\megaOS\syscalls.h">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="src\userspace\demos.h">
       <SubType>compile</SubType>
     </Compile>
     <Compile Include="src\userspace\userspace.h">
