@@ -38,6 +38,7 @@ The **kernel** is organized in layers. Each layer only accesses the layers below
 
 ```
 src/
+├─ main.c                        entry point (board init, start megaOS with userspace)
 ├─ asf.h, ASF/, config/          Atmel Software Framework (board support, GPIO, LEDs)
 ├─ megaOS/
 │  ├─ core/
@@ -51,7 +52,7 @@ src/
 │  │  ├─ services/               process service (create a process)
 │  │  ├─ structures/             Process structure
 │  │  ├─ system_container/       ProcessList, ProcessWaitList
-│  │  └─ main.c, megaOS.c/.h     entry point, init_megaOS, run_megaOS
+│  │  └─ megaOS.c/.h             init_megaOS, run_megaOS
 │  ├─ error_handling/            error codes
 │  ├─ synchronisation/           critical section, lock, signal
 │  └─ syscalls.c/.h              user space API

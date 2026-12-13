@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 11.00
 # Atmel Studio Solution File, Format Version 11.00
-Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "megaOS", "megaOS\megaOS.cproj", "{2C9952A3-DA93-4DCF-9EF0-5E76BCFDD580}"
+Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "megaOS", "megaOS.cproj", "{2C9952A3-DA93-4DCF-9EF0-5E76BCFDD580}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
